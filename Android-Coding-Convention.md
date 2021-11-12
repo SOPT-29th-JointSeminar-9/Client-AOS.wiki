@@ -1,8 +1,5 @@
 # Android Coding Convention
 
-[![RevisedBy](https://img.shields.io/badge/Revised%20by-Team%20Mascota-orange.svg)](https://github.com/TeamMascota)
-
-
 ## 목차
 
 - [1. 기본](#1---)
