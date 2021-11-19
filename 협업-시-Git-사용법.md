@@ -35,13 +35,12 @@
 기본적으로 Git Flow 전략을 이용한다. 작업 시작 시 선행되어야 할 작업은 다음과 같다.
 
 ```
-1. Issue를 생성한다.
-2. feature Branch를 생성한다.
-3. Add - Commit - Push - Pull Request 의 과정을 거친다.
-4. Pull Request가 작성되면 작성자 이외의 다른 팀원이 Code Review를 한다.
-5. Code Review가 완료되면 Pull Request 작성자가 develop Branch로 merge 한다.
-6. merge된 작업이 있을 경우, 다른 브랜치에서 작업을 진행 중이던 개발자는 본인의 브랜치로 merge된 작업을 Pull 받아온다.
-7. 종료된 Issue와 Pull Request의 Label과 Project를 관리한다.
+1. feature Branch를 생성한다.
+2. Add - Commit - Push - Pull Request 의 과정을 거친다.
+3. Pull Request가 작성되면 작성자 이외의 다른 팀원이 Code Review를 한다.
+4. Code Review가 완료되면 Pull Request 작성자가 develop Branch로 merge 한다.
+5. merge된 작업이 있을 경우, 다른 브랜치에서 작업을 진행 중이던 개발자는 본인의 브랜치로 merge된 작업을 Pull 받아온다.
+6. 종료된 Issue와 Pull Request의 Label과 Project를 관리한다.
 ```
 
 ### 1.1.2. Etc.
@@ -82,27 +81,6 @@ hotfix/11-main-activty-bug
 
 <br>
 
-### 1.3. Issue
-
-작업 시작 전 Issue 생성이 선행되어야 한다. Issue는 작업 단위, 기능 단위로 생성하며 생성 후 표시되는 Issue Number를 참조하여 Branch Name과 Commit Message를 작성한다.
-
-이슈의 제목에는 기능의 대표적인 설명을 적고, 내용에는 세부적인 내용 및 작업 진행 상황을 작성한다. 
-
-이슈 생성 시 Github 오른편의 Assignee, Label, Project, Linked Pull Requests 를 적용한다. Assignee는 해당 이슈의 담당자, Label에는 `담당자`, `TODO`, `우선순위` 등의 Label을 추가한다. 작업 대기중인 Issue에는 `TODO`, 작업 진행 중이면 `In Progress`를, 완료된 Issue에는 `complete` Label을 추가한다.
-
-#### 1.3.1. Issue Naming Rule
-
-`[<PREFIX>] <Description>` 의 양식을 준수하되, Prefix는 협업하며 맞춰가기로 한다. 또한 Prefix는 대문자를 사용한다.
-
-#### 1.3.2. 예시
-
-```
-[FEAT] 회원가입 구현
-[DEBUG] MainActivity 버그 수정
-[STYLE] 폰트 변경
-```
-
-<br>
 
 ### 1.4. Commit
 
@@ -167,15 +145,6 @@ develop, main으로 merge할 때에는 Pull Request와 다른 팀원의 Code Rev
 
 Merge를 위해 Pull Request에 대한 팀원들의 Code Review를 수행한다. Code Review는 변경 사항에 대해 궁금한 점, 코드 가독성(변수명, 함수명 등)에 대한 조언 등을 작성한다. Code Review는 존댓말로 하며, 일방적인 시비나 비난은 금지한다. Pull Request 작성자는 Code Review에 대해 성실히 답변한다.
 
-<br>
-
-### 1.7. Label
-
-Issue, Pull Request를 한 눈에 파악하기 위해 Label을 추가한다. 필수적으로 추가되어야 할 Label은 `Assignee`, `TODO/In Progress/Complete`, `우선순위` 이다.
-
-- `Assignee` : 담당자의 Github 아이디
-- `TODO/In Progress/Complete` : Issue 혹은 Pull Request의 진행 상황, 진행 상황이 변경되면 기존의 Label을 삭제하고 새로운 Label을 부여한다.
-- `우선순위` : 기본적으로 0순위~3순위로 구분하며 각 우선순위는 `P0`, `P1`, `P2`, `P3` 등으로 표기한다.
 
 <br>
 
